@@ -8,6 +8,5 @@
       state: present
     - name: start nginx
       ansible.builtin.service:
-      state: service
+      state: started
     
-      
