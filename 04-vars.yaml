@@ -6,5 +6,5 @@
     trainer: shivakumar
     hours: 150
   tasks:
-    debug: 
+  - debug: 
     msg: "hi im learning  {{course}} trainer is {{trainer}} Duration is {{hours}}"
