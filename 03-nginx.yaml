@@ -1,14 +1,13 @@
-- name: install and start nginx
+- name: start and enable nginx
   hosts: frontend
   become: yes
   tasks:
-    - name: install nginx
+    - name: start nginx
       package:
         name: nginx
         state: present
-    - name: start nginx
+    - name: enable nginx
       service:
         name: nginx
         state: started
         enabled: yes
-    
