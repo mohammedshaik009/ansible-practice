@@ -1,5 +1,5 @@
-- name: "ping the server"
+- name: 
   hosts: frontend
   tasks:
-    - name: ping the server
-      ping:
+    - name: 
+      ping: 
