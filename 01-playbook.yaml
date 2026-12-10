@@ -1,0 +1,5 @@
+- name: "ping the sever"
+  hosts: frontend# Target the server
+  tasks: # Tasks == module == collection
+  - name: ping the server
+    tasks: 

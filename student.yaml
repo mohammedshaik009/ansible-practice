@@ -1,0 +1,30 @@
+- Name: "Shaik Mohammed"
+  DOB: "10-07-1996"
+  Mobile: 7032627009
+  Addresses:
+    - Type: "current"
+      Line: "12/5th"
+      Street: "RedlaBazar"
+      City: "Guntur"
+      Pincode: 520009
+    - Type: "permanent"
+      Line: "2/2 Redlabazar"
+      Street: "old Guntur"
+      City: "Guntur"
+      Pincode: 522001
+      
+- Name: "Shaik Mohammed"
+  DOB: "10-07-1996"
+  Mobile: 7032627009
+  Addresses:
+    - Type: "current"
+      Line: "12/5th"
+      Street: "RedlaBazar"
+      City: "Guntur"
+      Pincode: 520009
+    - Type: "permanent"
+      Line: "2/2 Redlabazar"
+      Street: "old Guntur"
+      City: "Guntur"
+      Pincode: 522001
+      

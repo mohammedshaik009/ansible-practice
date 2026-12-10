@@ -1,0 +1,46 @@
+<students>
+    <student1>
+        <FirstName>shaik</FirstName>
+        <LastName>Mohammed</LastName>
+        <DOB>10-06-1996</DOB>
+        <Mobile>7032627009</Mobile>
+            <Addresses>
+                <CurrentAddress>
+                    <Addressline1>house no 13-9-98</Addresslin1>
+                    <Addressline2>KPHB 4/5th line</Addressline2>
+                    <Landmark>KPHB</landmark>
+                    <city>Hyderabad</City>
+                    <pincode>500009</pincode>
+                <CurrentAddress>
+                <permanentAddress>
+                    <Addressline1>door no 15-6-33</Addressline>
+                    <Addressline2>redlabazar</Addressline2>
+                    <Landmark>old guntur</Lamdmark>
+                    <City>Guntur</City>
+                    <pincode>522001</pincode>
+                </permanentAddress>
+            </Addresses>
+    </student1>
+    <student2>
+        <FirstName>shaik</FirstName>
+        <LastName>Mohammed</LastName>
+        <DOB>10-06-1996</DOB>
+        <Mobile>7032627009</Mobile>
+            <Addresses>
+                <CurrentAddress>
+                    <Addressline1>house no 13-9-98</Addresslin1>
+                    <Addressline2>KPHB 4/5th line</Addressline2>
+                    <Landmark>KPHB</landmark>
+                    <city>Hyderabad</City>
+                    <pincode>500009</pincode>
+                </CureentAddress>
+                <permanentAddress>
+                    <Addressline1>door no 15-6-33</Addressline>
+                    <Addressline2>redlabazar</Addressline2>
+                    <Landmark>old guntur</Lamdmark>
+                    <City>Guntur</City>
+                    <pincode>522001</pincode>
+                </permanentAddress>
+            </Addresses>
+    </student2>
+</students>

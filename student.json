@@ -1,0 +1,43 @@
+{
+        "Students" : [
+            {
+            "FirstName" : "Shaik",
+            "LastName"  : "Mohammed",
+            "DOB"       : "10-07-1996",
+            "Mobile"    : 7032627009,
+            "Addresses" : [
+                {
+                    "Type" : "CurrentAddress",
+                    "Line" : "12/th line",
+                    "LandMark" : "KPHB",
+                    "City"  : "Hyd"
+                },
+                {   "Type" : "CurrentAddress",
+                    "Line" : "12/th line",
+                    "LandMark" : "KPHB",
+                    "City"  : "Hyd"
+
+                }
+            ]
+        },
+        {"FirstName" : "Shaik",
+            "LastName"  : "Mohammed",
+            "DOB"       : "10-07-1996",
+            "Mobile"    : 7032627009,
+            "Addresses" : [
+                {
+                    "Type" : "CurrentAddress",
+                    "Line" : "12/th line",
+                    "LandMark" : "KPHB",
+                    "City"  : "Hyd"
+                },
+                {   "Type" : "CurrentAddress",
+                    "Line" : "12/th line",
+                    "LandMark" : "KPHB",
+                    "City"  : "Hyd"
+
+                }
+            ]
+        }
+    ]
+}    
