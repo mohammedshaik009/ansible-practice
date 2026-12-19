@@ -3,8 +3,8 @@
   vars:
     full_name: Raju
   
-  vars_files:
-    - course.yaml
+  # vars_files:
+  #   - course.yaml
   
   vars_prompt:
     - name: fullname
