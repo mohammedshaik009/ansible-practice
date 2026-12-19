@@ -5,6 +5,7 @@
     course: Ansible # string
     duration: 10 # init/num
     is_live_sessions: true # bool
+    
   topics: # list
     - linux
     - shell
