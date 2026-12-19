@@ -1,0 +1,49 @@
+{
+    "students" : 
+    [
+        {
+            "First_Name" : "shaik",
+            "Last_Name" : "Mohammed",
+            "Dob" : "10-07-1996",
+            "Mobile" : 9381883644,
+            "addresses" : 
+            [
+                {
+                    "current_address" : "house_no:15/g",
+                    "address_line1" : "yv_street",
+                    "landmark" : "old_gnt",
+                    "city" : "gnt",
+                    "pincode" : 522001
+                },
+                {
+                    "permanent_address" : "house_no:66/g",
+                    "address_line1" : "reddy_street",
+                    "landmark" : "old_gnt",
+                    "city" : "gnt"
+                }
+            ]
+        },
+        {
+            "First_Name" : "shaik",
+            "Last_Name" : "Mohammed",
+            "Dob" : "10-07-1996",
+            "Mobile" : 9381883644,
+            "addresses" : 
+            [
+                {
+                    "current_address" : "house_no:15/g",
+                    "address_line1" : "yv_street",
+                    "landmark" : "old_gnt",
+                    "city" : "gnt",
+                    "pincode" : 522001
+                },
+                {
+                    "permanent_address" : "house_no:66/g",
+                    "address_line1" : "reddy_street",
+                    "landmark" : "old_gnt",
+                    "city" : "gnt"
+                }
+            ]
+        }
+    ]
+}

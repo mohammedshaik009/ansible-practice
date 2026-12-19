@@ -1,0 +1,32 @@
+- First_Name: "shaik"
+  Last_Name: "Mohammed"
+  DOB: "10-07-1996"
+  Mobile: 9381883644
+  Addresses:
+    - type: current
+      address_line1: house_no:55/g
+      street: YV_street
+      landmark: old_gnt
+      city: guntur
+    - type: permanent
+      address_line1: house_no:88/c
+      street: reddy_street
+      landmark: old_gnt
+      city: guntur
+      
+- First_Name: "shaik"
+  Last_Name: "Mohammed"
+  DOB: "10-07-1996"
+  Mobile: 9381883644
+  Addresses:
+    - type: current
+      address_line1: house_no:55/g
+      street: YV_street
+      landmark: old_gnt
+      city: guntur
+    - type: permanent
+      address_line1: house_no:88/c
+      street: reddy_street
+      landmark: old_gnt
+      city: guntur
+      
