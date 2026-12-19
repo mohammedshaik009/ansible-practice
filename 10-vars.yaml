@@ -3,4 +3,4 @@
   tasks:
     - name: demo on vars
       debug:
-        msg: "Hi Iam leanring {{COURSE}}, trainer is {{TRAINER}} and duration is {{DURATION}} hours and common_key is {{common_key}}"
+        msg: "Hi Iam learing {{COURSE}}, trainer is {{TRAINER}} and duration is {{DURATION}} hours and common_key is {{common_key}}"
