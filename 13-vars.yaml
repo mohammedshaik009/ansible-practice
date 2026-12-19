@@ -13,7 +13,7 @@
   
   tasks:
     - name: print information
-      vars: 
-        fullname: Mohammed
+      # vars: 
+      #   fullname: Mohammed
       debug:
         msg: hi {{fullname}}
