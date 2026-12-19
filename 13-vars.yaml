@@ -1,0 +1,19 @@
+- name: demo on preference
+  hosts: frontend
+  vars:
+    full_name: Raju
+  
+  vars_files:
+    - course.yaml
+  
+  vars_prompt:
+    - name: fullname
+      prompt: please enter your fullname
+      private: false
+  
+  tasks:
+    - name: print information
+      vars: 
+        fullname: Mohammed
+      debug:
+        msg: hi {{fullname}}
