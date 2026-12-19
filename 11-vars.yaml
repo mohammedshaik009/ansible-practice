@@ -1,0 +1,6 @@
+- name: demo on variables
+  hosts: frontend
+  tasks:
+    - name: demo on vars
+      debug:
+        msg: hi {{name}}
