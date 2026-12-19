@@ -16,4 +16,4 @@
   tasks:
   - name: print information
     debug:
-      msg: hi course is {{course}}, duration is {{duration}}, topics are {{topics}} and details are {{more_details}} 
+      msg: hi course is {{course}}, duration is {{duration}}, topics are {{topics}}, is_live_sessions {{is_live_sessions}} and details are {{more_details}} 
