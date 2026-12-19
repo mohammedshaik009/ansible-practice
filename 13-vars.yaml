@@ -1,7 +1,7 @@
 - name: demo on preference
   hosts: frontend
   vars:
-    full_name: Raju
+    fullname: Raju
   
   # vars_files:
   #   - course.yaml
